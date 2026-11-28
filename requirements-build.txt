@@ -1,10 +1,12 @@
 # Versões testadas da pasta portátil (build.bat). Fixadas de propósito: o OpenCV 5
 # removeu o detector de rosto e o executável deve sair igual a cada build.
+# O build usa o Python 3.14: toda versão daqui precisa ter wheel para ele (a 1.23.2 do
+# onnxruntime não tem e quebrava o build.bat). Antes de trocar uma versão, rode o build.bat.
 fastapi==0.162.2
 uvicorn==0.46.0
 python-multipart==0.0.28
 faster-whisper==1.2.1
-onnxruntime==1.23.2
+onnxruntime==1.31.1
 ctranslate2==4.8.4
 opencv-python==4.14.*
 numpy==2.4.4
